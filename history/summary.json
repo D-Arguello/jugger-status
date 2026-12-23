@@ -5,16 +5,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/jugger.app.ico",
     "slug": "jugger-app",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 256,
-    "timeDay": 221,
-    "timeWeek": 212,
-    "timeMonth": 251,
-    "timeYear": 256,
-    "dailyMinutesDown": {}
+    "uptime": "98.44%",
+    "uptimeDay": "51.56%",
+    "uptimeWeek": "93.08%",
+    "uptimeMonth": "98.41%",
+    "uptimeYear": "98.44%",
+    "time": 255,
+    "timeDay": 180,
+    "timeWeek": 203,
+    "timeMonth": 241,
+    "timeYear": 255,
+    "dailyMinutesDown": {
+      "2026-12-23": 232,
+      "2026-12-22": 465
+    }
   }
 ]
